@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Botas da Ariat</title>
+</head>
+<body>
+  <!-- Site totalmente feito com tabela, incluindo cabeçalho e rodapé -->
+
+  <table border="1" cellpadding="8" cellspacing="0" width="100%">
+    <!-- Cabeçalho -->
+    <tr>
+      <td colspan="3" align="center">
+        <h1>Botas Ariat </h1>
+      </td>
+    </tr>
+
+    <!-- Corpo principal -->
+    <tr>
+      <!-- Coluna esquerda: botões para trocar fotos -->
+      <td width="20%" valign="top" align="center">
+        <h3></h3>
+        <button type="button" onclick="showImage(1)">Bota Masculina  </button><br><br>
+        <button type="button" onclick="showImage(2)">Bota ariat feminina</button><br><br>
+        <button type="button" onclick="showImage(3)">Bota ariat casal </button>
+      </td>
+
+      <!-- Coluna central: imagem mostrada -->
+      <td width="60%" align="center" valign="middle">
+        <h2>Botas da Ariat</h2>
+        <img id="mainImage" src="bota lanc.webp" alt="Bota Ariat" title="Bota Ariat" width="600" height="400">
+        <p id="caption">Bota Ariat lançamento</p>
+      </td>
+
+      <!-- Coluna direita: links -->
+      <td width="20%" valign="top">
+        <h3>Links Oficiais</h3>
+        <ul>
+          <li><a href="https://www.ariat.com/c/mens-boots" target="_blank">Botas Masculinas Ariat</a></li>
+          <li><a href="https://www.ariat.com/c/womens-boots" target="_blank">Botas Femininas Ariat</a></li>
+          <li><a href="https://www.ariat.com/" target="_blank">Página Principal Ariat</a></li>
+        </ul>
+      </td>
+    </tr>
+
+    <!-- Rodapé -->
+    <tr>
+      <td colspan="3" align="center">
+        <p>© 2025 Botas da Ariat | contato@botasariatsite.com.br</p>
+      </td>
+    </tr>
+  </table>
+
+  <script>
+    // URLs das três imagens (podem ser trocadas por imagens reais)
+    var images = [
+      {
+        src: 'bota masc ariat.webp',
+        caption: 'Bota Ariat em couro de avestruz'
+      },
+      {
+        src: 'bota fem ariat.jpg',
+        caption: 'Bota Ariat estilo faroeste com bico quadrado arredondado'
+      },
+      {
+        src: 'bota casal ariat.jpeg',
+        caption: ' Bota Ariat casal em couro legitimo'
+      }
+    ];
+
+    function showImage(n) {
+      var i = Math.max(1, Math.min(3, parseInt(n, 10))) - 1;
+      var img = document.getElementById('mainImage');
+      var cap = document.getElementById('caption');
+      img.src = images[i].src;
+      cap.textContent = images[i].caption;
+    }
+  </script>
+</body>
+</html>
